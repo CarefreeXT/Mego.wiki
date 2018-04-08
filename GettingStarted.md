@@ -2,10 +2,10 @@
 我们将创建一个简单的数据新增及查询来演示 Mego 的使用过程。演示中都是使用 Visual Studio 2017 作为开发工具，SQL Server 2012 作为数据库。
 ## 创建项目
 首先我们先创建一个名为 MegoGetStarted 控制台项目，如下图所示。
-![](../img/GetStarted1.png)
+![](GetStarted1.png)
 ## 安装Nuget包
 从Visual Studio中的Nuget的包管理器中查找Caredev.Mego可以安装Mego如下图所示。
-![](../img/GetStarted2.png)
+![](GetStarted2.png)
 ## 创建连接字符串
 这一步需要确定连接数据库的连接字符串。
 ```xml
