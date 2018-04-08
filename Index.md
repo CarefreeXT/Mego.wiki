@@ -1,5 +1,5 @@
 # Mego 开发文档
-[**Mego** 快速概述](Home.md)
+[**Mego** 快速概述](Introduce.md)
 * 主要特性
 * 获取Mego
 * 使用流程
