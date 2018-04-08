@@ -130,15 +130,3 @@
 * Sybase
 * DB2
 * SAP HAHA
-
-
-
-
-
-
-
-
-
-
-
-
