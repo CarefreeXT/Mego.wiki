@@ -15,4 +15,4 @@ PM> Install-Package AutoMapper
 ## How can I get help?
 First of all, you can refer to our [\[Mego Development Documents\]] (EN_Index.md), which can answer the main questions of using this framework, for quick questions, [Stack Overflow](https://stackoverflow.com/ ) Or [Blog Park] (http://www.cnblogs.com/CarefreeXT/) is a good choice. For more difficult questions, please contact us via email (carefreext@hotmail.com). Finally, for errors, issues, or feature requests, create a GitHub issue.
 
-[\[中文文档\]] (CN_Index.md)
+[\[中文文档\]](CN_Index.md)
