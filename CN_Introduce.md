@@ -17,21 +17,20 @@ dotnet add package Caredev.Mego
 ## 模型
 使用 Mego 时，使用模型执行数据访问。模型由实体类和表示与数据库的会话的派生上下文组成，所有查询和保存数据的操作都是由上下文完成的。请参阅[创建模型](CN_CreateModelBase)以了解更多信息。
 ```c#
-    public class OrderManageEntities : DbContext
-    {
-        public OrderManageEntities()
-            : base("OrderConn")
-        { }
-        
-        public DbSet<Customer> Customers { get; set; }
-    }
-
-    public class Customer
-    {
-        public int Id { get; set; }
-        
-        public string Name { get; set; }
-    }
+public class OrderManageEntities : DbContext
+{
+    public OrderManageEntities()
+        : base("OrderConn")
+    { }
+    
+    public DbSet<Customer> Customers { get; set; }
+}
+public class Customer
+{
+    public int Id { get; set; }
+    
+    public string Name { get; set; }
+}
 ```
 ## 查询
 使用语言集成查询（LINQ）从数据库中检索数据对象的实例。请参阅[查询数据](CN_QueryBase)以了解更多信息。

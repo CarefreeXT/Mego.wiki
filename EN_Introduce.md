@@ -17,21 +17,20 @@ dotnet add package Caredev.Mego
 ## Model
 When using Mego, use the model to perform data access. The model consists of entity classes and derived contexts that represent the session with the database. All operations for querying and saving data are done by the context. See [Create model](EN_CreateModelBase) for more information.```
 ```c#
-    public class OrderManageEntities : DbContext
-    {
-        public OrderManageEntities()
-            : base("OrderConn")
-        { }
-        
-        public DbSet<Customer> Customers { get; set; }
-    }
-
-    public class Customer
-    {
-        public int Id { get; set; }
-        
-        public string Name { get; set; }
-    }
+public class OrderManageEntities : DbContext
+{
+    public OrderManageEntities()
+        : base("OrderConn")
+    { }
+    
+    public DbSet<Customer> Customers { get; set; }
+}
+public class Customer
+{
+    public int Id { get; set; }
+    
+    public string Name { get; set; }
+}
 ```
 ## Query
 Use Language-Integrated Query (LINQ) to retrieve an instance of a data object from a database. See [Query Data](EN_QueryBase) for more information.
