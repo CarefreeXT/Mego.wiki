@@ -1,6 +1,6 @@
 # Basic Query
 Mego uses language-integrated queries (LINQ) to query data from a database. LINQ allows you to write strongly typed queries based on derived contexts and entity classes using C# (or other .NET languages). The representation of the LINQ query is passed to the database provider and translated into a database-specific query language (eg SQL of a relational database).
->The models for the document code examples are based on [models used for test cases] (https://github.com/CarefreeXT/Mego/tree/master/test/Caredev.Mego.Tests/Models).
+>The models for the document code examples are based on [models used for test cases](https://github.com/CarefreeXT/Mego/tree/master/test/Caredev.Mego.Tests/Models).
 ## Load All Data
 ```c#
 using (var db = new OrderManageEntitie())

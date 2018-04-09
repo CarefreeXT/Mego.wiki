@@ -1,5 +1,5 @@
 # Loading Relational Data
-Mego allows you to use the navigation properties in the model to load related data objects. Currently only mandatory loading of data objects is supported. The relationship data can only be loaded if the relationship is correctly configured. For related content, refer to the [Relational Configuration] (EN_CreateModelAdvanced.md) document.
+Mego allows you to use the navigation properties in the model to load related data objects. Currently only mandatory loading of data objects is supported. The relationship data can only be loaded if the relationship is correctly configured. For related content, refer to the [Relational Configuration](EN_CreateModelAdvanced) document.
 ## Loading Object Properties
 You can use the `Include` method to specify the relevant data to include in the query results. In the following two examples, the orders returned in the results will contain the corresponding customer's data populated into the Customer property.
 ```c#
