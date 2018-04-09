@@ -1,15 +1,15 @@
-# 基础查询
- Mego 使用语言集成查询（LINQ）从数据库查询数据。LINQ允许您使用C＃（或其他.NET语言）根据派生的上下文和实体类编写强类型查询。将LINQ查询的表示传递给数据库提供者，翻译为数据库特定的查询语言（例如关系数据库的SQL）。
-  >文档代码示例的模型都是基于[测试用例所用的模型](https://github.com/CarefreeXT/Mego/tree/master/test/Caredev.Mego.Tests/Models)。
-## 加载所有数据
+# Basic Query
+Mego uses language-integrated queries (LINQ) to query data from a database. LINQ allows you to write strongly typed queries based on derived contexts and entity classes using C# (or other .NET languages). The representation of the LINQ query is passed to the database provider and translated into a database-specific query language (eg SQL of a relational database).
+>The models for the document code examples are based on [models used for test cases] (https://github.com/CarefreeXT/Mego/tree/master/test/Caredev.Mego.Tests/Models).
+## Load All Data
 ```c#
 using (var db = new OrderManageEntitie())
 {
     var list = db.Products.ToList();
 }
 ```
-## 加载单个数据
-比较常用的方法，可以支持`First()`、`Single()`、`ElementAt()`。
+## Loading Single Data
+More commonly used methods support `First()`, `Single()`, and `ElementAt()`.
 ```c#
 using (var db = new OrderManageEntit())
 {
@@ -22,21 +22,21 @@ using (var db = new OrderManageEntit())
     var data = db.Products.ElementAt(4);
 }
 ```
-## 汇总查询
+## Summary Query
 ```c#
 using (var db = new OrderManageEntit())
 {
     var data = db.Products.Count();
 }
 ```
-## 查询过滤
+## Query Filter
 ```c#
 using (var db = new OrderManageEnti())
 {
     var data = db.Products.Where(a => a.Name.Contains("P")).ToArray();
 }
 ```
-## 查询投影
+## Query Projection
 ```c#
 using (var db = new OrderManageEntiti())
 {
@@ -49,14 +49,14 @@ using (var db = new OrderManageEntiti())
     var data = query.ToList();
 }
 ```
-## 查询分页
+## Query Pagination
 ```c#
 using (var db = new OrderManageEntities())
 {
     var data = db.Products.Take(10).Skip(20);
 }
 ```
-## 内连接查询
+## Inner Join Query
 ```c#
 using (var db = new OrderManageEntities())
 {
@@ -66,7 +66,7 @@ using (var db = new OrderManageEntities())
     var data = query.ToList();
 }
 ```
-## 左连接查询
+## Left Join Query
 ```c#
 using (var db = new OrderManageEntities())
 {
@@ -77,7 +77,7 @@ using (var db = new OrderManageEntities())
     var data = query.ToList();
 }
 ```
-## 多查询连接
+## Multiple Query Connections
 ```c#
 using (var db = new OrderManageEntities())
 {
@@ -99,3 +99,5 @@ using (var db = new OrderManageEntities())
     var data = query.ToArray();
 }
 ```
+
+[\[Document Index\]](EN_Index)

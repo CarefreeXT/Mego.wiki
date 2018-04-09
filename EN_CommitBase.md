@@ -1,6 +1,6 @@
-# 基本保存操作
-在Mego中没有更改跟踪，也就是说所有的新增、更新及删除都需要开发者自行判断。Mego会最为实际的将各个数据操作提交给数据库并执行。
-## 添加数据
+# Basic Save Operation
+There is no change tracking in Mego, which means that all new additions, updates, and deletions require the developer's discretion. Mego will actually submit each data operation to the database and execute it.
+## Adding Data
 ```c#
 using (var db = new OrderManageEntities())
 {
@@ -13,7 +13,7 @@ using (var db = new OrderManageEntities())
     db.Executor.Execute();
 }
 ```
-## 更新数据
+## Update Data
 ```c#
 using (var db = new OrderManageEntities())
 {
@@ -27,7 +27,7 @@ using (var db = new OrderManageEntities())
     db.Executor.Execute();
 }
 ```
-## 删除数据
+## Delete Data
 ```c#
 using (var db = new OrderManageEntities())
 {
@@ -38,8 +38,8 @@ using (var db = new OrderManageEntities())
     db.Executor.Execute();
 }
 ```
-## 多个操作一次提交
-以下示例中在执行最终操作时，Mego会将添加、更新和修改自动合并为一个命令提交。
+## Multiple Submissions At Once
+In the following example, when performing the final operation, Mego automatically merges the additions, updates, and modifications into one command submission.
 ```c#
 using (var db = new OrderManageEntities())
 {
@@ -58,3 +58,5 @@ using (var db = new OrderManageEntities())
     db.Executor.Execute();
 }
 ```
+
+[\[Document Index\]](EN_Index)

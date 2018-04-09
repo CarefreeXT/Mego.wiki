@@ -1,23 +1,29 @@
-[**Mego** 快速概述](Home.md)
+[Welcome to Mego](EN_Home)
+[Quick Overview](EN_Introduce)
 
-入门
-* [**Mego** 快速开始](GettingStarted.md)
-* [从EF迁移到Mego框架](GettingStartedForEF.md)
+Getting Started
+* [Quick Start](EN_GettingStarted)
+* [Migrating from EF6/EFCore to Mego Framework](EN_GettingStartedForEF)
 
-创建模型
-* [数据注释建模](CreateModelBase.md)
-* [数据库建模](CreateModelForDB.md)
-* [建模高级主题](CreateModelAdvanced.md)
+Create A Model
+* [Data Annotation Modeling](EN_CreateModelBase)
+* [Database Modeling](EN_CreateModelForDB)
+* [Modeling Advanced Topics](EN_CreateModelAdvanced)
 
-查询数据
-* [基础查询](QueryBase.md)
-* [复杂查询](QueryComplex.md)
-* [加载关系数据](QueryLoadRelation.md)
+Query Data
+* [Basic Query](EN_QueryBase)
+* [Complex Query](EN_QueryComplex)
+* [Loading Relational Data](EN_QueryLoadRelation)
 
-数据提交
-* [基本保存操作](CommitBase.md)
-* [保存关系数据](CommitRelation.md)
-* [数据属性生成值](CommitValueGenerate.md)
-* [复杂保存操作](CommitAdvanced.md)
-* [处理并发冲突](CommitConcurrency.md)
-* [事务](CommitTransaction.md)
+Data Commit
+* [Basic Save Operation](EN_CommitBase)
+* [Save Relational Data](EN_CommitRelation)
+* [Data Property Generated Value](EN_CommitValueGenerate)
+* [Complex Save Operation](EN_CommitAdvanced)
+* [Handle Concurrency Conflicts](EN_CommitConcurrency)
+* [Transactions](EN_CommitTransaction)
+
+Advanced Theme
+* [Anonymous Object Manipulation](EN_AnonymousObject)
+* [Native SQL Operations](EN_RawSQLOperate)
+* [Database Provider](EN_DatabaseProvider)

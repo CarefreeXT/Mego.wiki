@@ -2,20 +2,18 @@
 Mego 还支持一些更高级的LLINQ查询写法，本文只列出一部分。
 ## 分组汇总查询
 ```c#
-            using (var db = new OrderManageEntities())
-            {
-                var query = from a in db.Products
-                            group a by a.Category into g
-                            select new
-                            {
-                                g.Key,
-                                Count = g.Count(),
-                                Max = g.Max(a => a.Id)
-                            };
-                var data = query.ToArray();
-            }
-```
-```c#
+using (var db = neOrderManageEntities())
+{
+    var query = from a in db.Products
+                group a by a.Category into g
+                select new
+                {
+                    g.Key,
+                    Count = g.Count(),
+                    Max = g.Max(a => a.Id)
+                };
+    var data = query.ToArray();
+}
 ```
 ## 分组查询及分页
 ```c#
@@ -61,3 +59,5 @@ using (var db = new OrderManageEntities())
     var data = query.ToArray();
 }
 ```
+
+[\[文档目录\]](CN_Index)

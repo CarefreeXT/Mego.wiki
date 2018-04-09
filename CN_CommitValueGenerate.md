@@ -45,12 +45,14 @@ public class GeneratedDateTimeAttribute : GeneratedExpressionAttribute
 ```
 之后我们将这个特性应用到指定的属性上，例如：
 ```c#
-    public class Customer
-    {
-        public int Id { get; set; }
+public class Customer
+{
+    public int Id { get; set; }
 
-        [GeneratedDateTime(EGeneratedPurpose.InsertUpdate)]
-        public Database UpdateDate { get; set; }
-    }
+    [GeneratedDateTime(EGeneratedPurpose.InsertUpdate)]
+    public Database UpdateDate { get; set; }
+}
 ```
 当数据对象Customer在插入或更新时都会执行数据库当前时间来更新UpdateDate字段。
+
+[\[文档目录\]](CN_Index)

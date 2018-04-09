@@ -1,5 +1,5 @@
 # 加载关系数据
-Mego允许您使用模型中的导航属性来加载相关数据对象。目前只支持强制加载数据对象。只有正确配置了关系才能加载关系数据，相关内容可参考[关系配置](CreateModelAdvanced.md)文档。
+Mego允许您使用模型中的导航属性来加载相关数据对象。目前只支持强制加载数据对象。只有正确配置了关系才能加载关系数据，相关内容可参考[关系配置](CN_CreateModelAdvanced)文档。
 ## 加载对象属性
 您可以使用该`Include`方法指定要包含在查询结果中的相关数据。在以下两个示例中，结果中返回的订单中会包含相应客户的数据填充到Customer属性中。
 ```c#
@@ -64,3 +64,5 @@ using (var db = new OrderManageEntities())
     var data = query.ToArray();
 }
 ```
+
+[\[文档目录\]](CN_Index)

@@ -1,8 +1,7 @@
-
-# 复杂保存操作
-Mego框架还提供了更强大的数据更新API，以简化开发工作，同时也保证的性能。
-## 指定属性添加数据
-本列中指定插入一个数据对象，并且只会插入三列数据，最后两个属性是以表达式的形式插入。
+# Complex Save Operation
+The Mego framework also provides a more powerful data commit API to simplify development while also guaranteeing performance.
+## Specify Property To Add Data
+A data object is specified in this column, and only three columns of data are inserted. The last two properties are inserted as expressions.
 ```c#
 using (var db = new OrderManageEntities())
 {
@@ -21,8 +20,8 @@ using (var db = new OrderManageEntities())
     db.Executor.Execute();
 }
 ```
-## 指定属性更改数据
-本例中指定更新一个数据对象的Name和Address1属性，并且Address1的值是计算出来的。
+## Specifying Property For Change Data
+This example specifies to update the Name and Address1 properties of a data object, and the value of Address1 is calculated.
 ```c#
 using (var db = new OrderManageEntities())
 {
@@ -37,8 +36,8 @@ using (var db = new OrderManageEntities())
     db.Executor.Execute();
 }
 ```
-## 条件删除数据
-本例中指定删除满足Number等于1的所有Warehouse。
+## Condition To Delete Data
+This example specifies to delete all Warehouses that satisfy Number equal to 1.
 ```c#
 using (var db = new OrderManageEntities())
 {
@@ -46,8 +45,8 @@ using (var db = new OrderManageEntities())
     db.Executor.Execute(operate);
 }
 ```
-## 联合添加数据
-本例中将从Product对应的数据表中查询出结果并插入到Customer对应的数据表中。
+## Jointly Add Data
+In this example, the result will be queried from the corresponding data table of Product and inserted into the data table corresponding to Customer.
 ```c#
 using (var db = new OrderManageEntities())
 {
@@ -63,8 +62,8 @@ using (var db = new OrderManageEntities())
     db.Executor.Execute(operate);
 }
 ```
-## 联合更新数据
-本例中将从Customer及Product中查找主键相同的数据并更新指定字段。
+## Jointly Updating Data
+In this example, the same data as the primary key is looked up from Customer and Product and the specified field is updated.
 ```c#
 using (var db = new OrderManageEntities())
 {
@@ -80,7 +79,7 @@ using (var db = new OrderManageEntities())
     db.Executor.Execute(operate);
 }
 ```
-## 联合删除数据
+## Jointly Delete Data
 ```c#
 using (var db = new OrderManageEntities())
 {
@@ -91,3 +90,5 @@ using (var db = new OrderManageEntities())
     db.Executor.Execute(operate);
 }
 ```
+
+[\[Document Index\]](EN_Index)

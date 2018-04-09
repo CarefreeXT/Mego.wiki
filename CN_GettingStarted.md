@@ -1,4 +1,4 @@
-## **Mego** 快速开始
+# 快速开始
 我们将创建一个简单的数据新增及查询来演示 Mego 的使用过程。演示中都是使用 Visual Studio 2017 作为开发工具，SQL Server 2012 作为数据库。
 ## 创建项目
 首先我们先创建一个名为 MegoGetStarted 控制台项目，如下图所示。
@@ -64,5 +64,6 @@ using (var db = new MegoDemoContext())
 ```
 以上我们插入了一条数据，并查出所有数据。
 
-
 至此做完成的入门DEMO。
+
+[\[文档目录\]](CN_Index)
