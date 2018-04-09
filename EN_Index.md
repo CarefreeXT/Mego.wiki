@@ -1,7 +1,8 @@
 # Mego Development Documentation
-[Welcome to Mego](EN_Home)
 
 [\[中文文档\]](CN_Index)
+
+[Welcome to Mego](EN_Home)
 
 [Quick Overview](EN_Introduce)
 * Get Mego
